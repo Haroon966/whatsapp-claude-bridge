@@ -1,0 +1,17 @@
+{
+  "owner": "15551234567",
+  "owner_name": "Sam",
+  "reply_mode": "voice",
+  "live": false,
+  "echo_transcript": false,
+  "claude_cwd": "/home/YOUR_USER/claude-home",
+  "claude_base_session": "",
+  "stt_python": "/home/YOUR_USER/whatsapp-bridge/.venv/bin/python",
+  "tts_python": "/home/YOUR_USER/whatsapp-bridge/.venv/bin/python",
+  "device_name": "whatsapp-bridge",
+  "guests_enabled": false,
+  "guests": {
+    "15557654321": { "name": "a friend", "enabled": false, "role": "friend", "fyi": true },
+    "15559876543": { "name": "family", "enabled": false, "role": "assistant", "fyi": false, "max_turns": 60 }
+  }
+}

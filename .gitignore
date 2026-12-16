@@ -1,0 +1,63 @@
+# Allow-list: only these files are ever committed. Everything else in this folder stays local.
+/*
+!/.gitignore
+!/README.md
+!/index.js
+!/package.json
+!/package-lock.json
+!/config.example.json
+!/notify.sh
+!/notify-voice.sh
+!/notify-audio.sh
+!/notify-file.sh
+!/voice/
+/voice/*
+!/voice/stt.py
+!/voice/tts.py
+!/jobs/
+/jobs/*
+!/jobs/spawn.sh
+!/jobs/list.sh
+!/jobs/guest-send.sh
+
+# Never commit, even if the allow-list above changes. These win because they come last.
+# WhatsApp session keys (Baileys multi-file auth state): as sensitive as the phone itself
+auth/
+# Personal config: owner and guest phone numbers, LIDs
+config.json
+config.json.*
+# Claude session id
+session.json
+session.json.*
+# Incoming media, live mode queue, logs and chat history
+inbox/
+outbox/
+guests/
+live-inbox.jsonl
+live-inbox.cursor
+messages.log
+*.log
+*.jsonl
+# Background job briefs and results (personal task content)
+jobs/*.md
+jobs/*.log
+jobs/*.done
+# QR code, voice output, temp files
+qr.png
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ogg
+*.wav
+*.mp3
+*.pdf
+*.tmp
+# Backups and secrets
+*.bak
+*.bak.*
+.env
+.env.*
+*.key
+*.pem
+node_modules/
